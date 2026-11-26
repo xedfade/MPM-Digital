@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPM Digital</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #07050c;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            padding: 30px 20px;
+            background-image: radial-gradient(circle at top center, rgba(168, 85, 247, 0.25), transparent 60%);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(192, 132, 252, 0.35);
+            margin-bottom: 50px;
+        }
+
+        .brand {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: #e9d5ff;
+            text-shadow: 0 0 10px #a855f7, 0 0 25px #9333ea;
+        }
+
+        .badge {
+            background: rgba(168, 85, 247, 0.15);
+            border: 1px solid #a855f7;
+            color: #f3e8ff;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            box-shadow: 0 0 12px rgba(168, 85, 247, 0.4);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 30px 15px 60px;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 18px;
+            color: #ffffff;
+        }
+
+        .hero h1 span {
+            color: #d8b4fe;
+            text-shadow: 0 0 12px #a855f7, 0 0 30px #9333ea;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: 0 auto 32px;
+            font-size: 18px;
+            color: #d4d4d8;
+        }
+
+        .btn-order {
+            display: inline-block;
+            padding: 16px 42px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #ffffff;
+            background: linear-gradient(135deg, #9333ea, #6b21a8);
+            border: 2px solid #d8b4fe;
+            border-radius: 12px;
+            text-decoration: none;
+            cursor: pointer;
+            box-shadow: 0 0 18px #a855f7, 0 0 35px rgba(147, 51, 234, 0.7);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-order:hover {
+            transform: scale(1.04);
+            box-shadow: 0 0 25px #e9d5ff, 0 0 50px #a855f7;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 25px;
+            color: #e9d5ff;
+            text-shadow: 0 0 10px rgba(168, 85, 247, 0.7);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: #130d21;
+            border: 1px solid #a855f7;
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: 0 0 15px rgba(168, 85, 247, 0.22);
+        }
+
+        .card h3 {
+            color: #e9d5ff;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #d4d4d8;
+            font-size: 15px;
+        }
+
+        .team-box {
+            background: #130d21;
+            border: 2px solid #a855f7;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
+            margin-bottom: 50px;
+        }
+
+        .team-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .member {
+            background: #1e1336;
+            border: 1px solid #c084fc;
+            color: #ffffff;
+            padding: 12px 22px;
+            border-radius: 10px;
+            font-weight: bold;
+            box-shadow: 0 0 10px rgba(168, 85, 247, 0.35);
+        }
+
+        footer {
+            text-align: center;
+            color: #a1a1aa;
+            font-size: 14px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(168, 85, 247, 0.25);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">MPM Digital</div>
+            <div class="badge">Kreativní studio</div>
+        </header>
+
+        <section class="hero">
+            <h1>Tvorba, která má <span>neonový tah</span></h1>
+            <p>
+                V <strong>MPM Digital</strong> tvoříme moderní reklamy, chytlavá videa, originální loga
+                a další digitální obsah, díky kterému bude vaše značka vidět.
+            </p>
+            <button type="button" class="btn-order">Objednat</button>
+        </section>
+
+        <h2 class="section-title">Co pro vás tvoříme</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Reklamy a kampaně</h3>
+                <p>Navrhujeme vizuály a reklamní formáty pro sociální sítě i online propagaci, které přitáhnou pozornost.</p>
+            </div>
+            <div class="card">
+                <h3>Videa</h3>
+                <p>Střih, dynamika, efekty a obsah připravený na Reels, TikTok, YouTube i prezentaci značek a projektů.</p>
+            </div>
+            <div class="card">
+                <h3>Loga a další tvorba</h3>
+                <p>Tvorba log, základního brandingu a grafiky na míru podle stylu, který sedne vašemu projektu.</p>
+            </div>
+        </div>
+
+        <section class="team-box">
+            <h2 class="section-title" style="margin-bottom: 10px;">Kdo stojí za MPM Digital</h2>
+            <p style="color: #d4d4d8;">Spojuje nás chuť tvořit výrazný a moderní obsah.</p>
+            <div class="team-list">
+                <div class="member">Matyáš Škaroupka</div>
+                <div class="member">Patrik Komenda</div>
+                <div class="member">Martin Přemysl Prokeš</div>
+            </div>
+        </section>
+
+        <footer>
+            MPM Digital — Reklamy, videa, loga a kreativní tvorba
+        </footer>
+    </div>
+</body>
+</html>
